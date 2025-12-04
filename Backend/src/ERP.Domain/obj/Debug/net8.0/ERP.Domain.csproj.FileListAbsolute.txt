@@ -1,0 +1,11 @@
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.AssemblyInfoInputs.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.AssemblyInfo.cs
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\bin\Debug\net8.0\ERP.Domain.deps.json
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\bin\Debug\net8.0\ERP.Domain.dll
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\bin\Debug\net8.0\ERP.Domain.pdb
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.dll
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\refint\ERP.Domain.dll
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ERP.Domain.pdb
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Domain\obj\Debug\net8.0\ref\ERP.Domain.dll

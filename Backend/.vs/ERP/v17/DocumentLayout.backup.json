@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F23456789012}|src\\ERP.Application\\ERP.Application.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.application\\interfaces\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F23456789012}|src\\ERP.Application\\ERP.Application.csproj|solutionrelative:src\\erp.application\\interfaces\\iinventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-345678901234}|src\\ERP.Domain\\ERP.Domain.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.domain\\entities\\inventory\\inventoryentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-345678901234}|src\\ERP.Domain\\ERP.Domain.csproj|solutionrelative:src\\erp.domain\\entities\\inventory\\inventoryentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-345678901234}|src\\ERP.Domain\\ERP.Domain.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.domain\\entities\\core\\coreentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3D4E5F6-A7B8-9012-CDEF-345678901234}|src\\ERP.Domain\\ERP.Domain.csproj|solutionrelative:src\\erp.domain\\entities\\core\\coreentities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5F6A7-B8C9-0123-DEFA-456789012345}|src\\ERP.Infrastructure\\ERP.Infrastructure.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.infrastructure\\data\\erpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5F6A7-B8C9-0123-DEFA-456789012345}|src\\ERP.Infrastructure\\ERP.Infrastructure.csproj|solutionrelative:src\\erp.infrastructure\\data\\erpdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ERP.API\\ERP.API.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|src\\ERP.API\\ERP.API.csproj|solutionrelative:src\\erp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F23456789012}|src\\ERP.Application\\ERP.Application.csproj|c:\\users\\ssss\\desktop\\webs\\msc\\erp\\backend\\src\\erp.application\\interfaces\\iproductionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F23456789012}|src\\ERP.Application\\ERP.Application.csproj|solutionrelative:src\\erp.application\\interfaces\\iproductionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:753002607:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:722296568:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:810322535:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IProductionService.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Application\\Interfaces\\IProductionService.cs",
+              "RelativeDocumentMoniker": "src\\ERP.Application\\Interfaces\\IProductionService.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Application\\Interfaces\\IProductionService.cs",
+              "RelativeToolTip": "src\\ERP.Application\\Interfaces\\IProductionService.cs",
+              "ViewState": "AgIAAAABAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:18:36.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IInventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Application\\Interfaces\\IInventoryService.cs",
+              "RelativeDocumentMoniker": "src\\ERP.Application\\Interfaces\\IInventoryService.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Application\\Interfaces\\IInventoryService.cs",
+              "RelativeToolTip": "src\\ERP.Application\\Interfaces\\IInventoryService.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAUwA4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:11:00.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryEntities.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Domain\\Entities\\Inventory\\InventoryEntities.cs",
+              "RelativeDocumentMoniker": "src\\ERP.Domain\\Entities\\Inventory\\InventoryEntities.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Domain\\Entities\\Inventory\\InventoryEntities.cs",
+              "RelativeToolTip": "src\\ERP.Domain\\Entities\\Inventory\\InventoryEntities.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAIA9wDAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:10:40.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoreEntities.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Domain\\Entities\\Core\\CoreEntities.cs",
+              "RelativeDocumentMoniker": "src\\ERP.Domain\\Entities\\Core\\CoreEntities.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Domain\\Entities\\Core\\CoreEntities.cs",
+              "RelativeToolTip": "src\\ERP.Domain\\Entities\\Core\\CoreEntities.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T19:54:21.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\ERP.API\\Program.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.API\\Program.cs",
+              "RelativeToolTip": "src\\ERP.API\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:42:59.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ERPDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Infrastructure\\Data\\ERPDbContext.cs",
+              "RelativeDocumentMoniker": "src\\ERP.Infrastructure\\Data\\ERPDbContext.cs",
+              "ToolTip": "C:\\Users\\ssss\\Desktop\\Webs\\MSC\\ERP\\Backend\\src\\ERP.Infrastructure\\Data\\ERPDbContext.cs",
+              "RelativeToolTip": "src\\ERP.Infrastructure\\Data\\ERPDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T15:41:56.907Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.csproj.AssemblyReference.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.AssemblyInfoInputs.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.AssemblyInfo.cs
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.csproj.CoreCompileInputs.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.API\obj\Debug\net8.0\ERP.API.MvcApplicationPartsAssemblyInfo.cache

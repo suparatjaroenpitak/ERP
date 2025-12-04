@@ -1,0 +1,5 @@
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Infrastructure\obj\Debug\net8.0\ERP.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Infrastructure\obj\Debug\net8.0\ERP.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Infrastructure\obj\Debug\net8.0\ERP.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Infrastructure\obj\Debug\net8.0\ERP.Infrastructure.AssemblyInfo.cs
+C:\Users\ssss\Desktop\Webs\MSC\ERP\Backend\src\ERP.Infrastructure\obj\Debug\net8.0\ERP.Infrastructure.csproj.CoreCompileInputs.cache
